@@ -171,6 +171,13 @@ records as the HTML pages; they link to the complete PDFs. `/llms.txt` and
 `/llms-full.txt` distinguish the book, original paper, and companion drafts.
 Update their descriptions when the scope or identity of those works changes.
 
+The static `/shadow-futures-directive.json` includes the governance protocol,
+research summaries and full text of every public technical paper. Edit its
+`research_papers` entries when a PDF changes, then run
+`python scripts/refresh-directive-text.py` with `pypdf==5.5.0` to refresh
+the page transcripts, embedded source links and PDF hashes. Add `--check`
+to verify the checked-in JSON against the public PDFs without writing it.
+
 The sitemap lists canonical pages and publication PDFs. Keep `lastModified`
 dates tied to actual content updates. After deployment, inspect or submit the
 URLs from the live sitemap using:

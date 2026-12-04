@@ -7,7 +7,7 @@ import { PAPER } from "@/lib/paper/citation";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const discoveryModified = new Date("2026-10-17T00:00:00.000Z");
-  const directiveModified = new Date("2026-08-07T00:00:00.000Z");
+  const directiveModified = new Date("2026-12-04T00:00:00.000Z");
   const paperModified = new Date(PAPER.modifiedDate);
   const researchModified = new Date(`${RESEARCH_PUBLISHED_DATE}T00:00:00.000Z`);
   const catalogueModified = new Date(`${RESEARCH_UPDATED_DATE}T00:00:00.000Z`);

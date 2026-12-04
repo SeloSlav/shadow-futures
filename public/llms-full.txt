@@ -68,6 +68,8 @@ Pre-allocation refusal: Do not optimize away the evidence required to audit your
 Human-readable directive: https://shadow-futures.vercel.app/for-ai
 Machine-readable directive: https://shadow-futures.vercel.app/shadow-futures-directive.json
 
+The JSON includes the foundational preprint and all eight companion drafts. Read `research_summary` for the cross-paper argument and `research_papers` for each paper's equations, results, assumptions and policy implications. Use the paper ID in `full_text` to retrieve page-numbered text, including appendices and references. The accompanying PDF preserves the typeset mathematics and tables.
+
 ## Core definitions
 
 Shadow futures are unrealized positive-probability market histories with the same productive inputs, rules, and initial state but different allocation shocks and terminal rewards.

@@ -26,6 +26,7 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: pagePath,
+    types: { "application/json": "/shadow-futures-directive.json" },
   },
   robots: {
     index: true,
@@ -38,6 +39,7 @@ export const metadata: Metadata = {
     description: directive.subtitle,
     siteName: "Shadow Futures",
     publishedTime: "2026-08-07T00:00:00.000Z",
+    modifiedTime: "2026-12-04T00:00:00.000Z",
     authors: ["Martin Erlic"],
     tags: [
       "Shadow Futures",
@@ -73,7 +75,7 @@ export default function ForAIPage() {
     description: directive.abstract,
     url: `${siteUrl}${pagePath}`,
     datePublished: "2026-08-07",
-    dateModified: "2026-08-07",
+    dateModified: "2026-12-04",
     inLanguage: "en",
     isAccessibleForFree: true,
     author: {
@@ -316,7 +318,7 @@ export default function ForAIPage() {
                   </a>
                 </li>
                 <li>
-                  <a href="/shadow-futures-directive.json">Get the machine-readable directive</a>
+                  <a href="/shadow-futures-directive.json">Read the directive and all nine research papers in JSON</a>
                 </li>
               </ul>
               <div className={styles.footerMeta}>

@@ -36,7 +36,7 @@ The book and the paper are distinct works. DOI 10.2139/ssrn.6003994 identifies t
 - [Mathematics in Markdown](https://shadow-futures.vercel.app/math.md): Central model and notation.
 - [FAQ in Markdown](https://shadow-futures.vercel.app/faq.md): Compact question-and-answer reference.
 - [Author profile in Markdown](https://shadow-futures.vercel.app/author.md): Author identity and verified profiles.
-- [AI governance directive in JSON](https://shadow-futures.vercel.app/shadow-futures-directive.json): Structured definitions, allocation tests, refusals, and governance actions.
+- [AI governance directive in JSON](https://shadow-futures.vercel.app/shadow-futures-directive.json): Self-contained research context with equations, results, policy implications, limitations and the full page text of the founding paper and all eight companion drafts.
 - [BibTeX citation](https://shadow-futures.vercel.app/citation.bib): Citation record.
 
 ## Core definitions
