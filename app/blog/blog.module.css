@@ -44,6 +44,9 @@
 .byline { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .6rem; }
 .prose { max-width: 65ch; margin: 2.3rem auto 0; font: 1.2rem/1.7 var(--font-serif); }
 .prose p { margin: 0 0 1.2em; }
+.figure { margin: 1.5em 0; }
+.figure img { display: block; width: 100%; height: auto; }
+.figure figcaption { margin-top: .55rem; font: .9rem/1.5 var(--font-sans); color: var(--muted); }
 .prose h2 { margin: 2.1em 0 .65em; font-size: clamp(1.8rem, 3.7vw, 2.55rem); }
 .prose strong { font-weight: 700; }
 .prose h2, .prose li { scroll-margin-top: 6rem; }
