@@ -196,6 +196,8 @@ or citations in AI answers.
 
 ## Project map
 
+The [blog backlog](BLOG_BACKLOG.md) holds essay pitches, research sources, and suggested links from published posts.
+
 ```text
 app/                 Routes, metadata, and page shells
 components/story/    Interactive narrative and visualizations
