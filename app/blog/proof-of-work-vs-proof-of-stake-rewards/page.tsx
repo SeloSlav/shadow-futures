@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 
 import { BLOCK_REWARDS as post, LOTTERY_ECONOMY } from "@/lib/blog";
 import { articleMetadata, BlogArticle } from "../blog-article";
@@ -58,7 +57,7 @@ export default function BlockRewardsPage() {
   return (
     <BlogArticle post={post} references={references}>
       <p>On September 15, 2023, a Bitcoin mining pool called F2Pool sent about 19.82 bitcoin back to Paxos. Five days earlier, Paxos had accidentally attached that amount to a transaction as its fee. F2Pool had mined the block. The Bitcoin software had accepted it. At the prices of the day the mistake was worth about half a million dollars, which made it worth somebody’s time at Paxos to ask for it back. What interests me is that anybody at F2Pool thought the answer should be yes <Cite source="paxos" />.</p>
-      <p>In <Link href={`${LOTTERY_ECONOMY.path}#proof-of-work-and-proof-of-stake`}>the lottery economy essay</Link>, I asked how much a musician’s place in the charts tells us about what she deserves to earn. Crypto gives us a sharper version of the question. Here we can specify exactly what somebody had to do to collect the money. Judging by the refund, at least one of the winners thought there was a little more to earning it than that.</p>
+      <p>In <a href={`${LOTTERY_ECONOMY.path}#proof-of-work-and-proof-of-stake`}>the lottery economy essay</a>, I asked how much a musician’s place in the charts tells us about what she deserves to earn. Crypto gives us a sharper version of the question. Here we can specify exactly what somebody had to do to collect the money. Judging by the refund, at least one of the winners thought there was a little more to earning it than that.</p>
 
       <h2>What did the Bitcoin miner prove?</h2>
       <p>A Bitcoin miner takes the header of a proposed block and runs it through a calculation that produces a number called a hash. The miner can change the input and try again. A number below the network’s target qualifies. Anyone can check a winning result cheaply, and nodes also check that the transactions and the payment the miner claims obey the rules. Finding such a result usually takes a great many tries. The block contains the winning header. It has no field for how many Tuesday afternoons or kilowatt-hours went into finding it <Cite source="mining" />.</p>
