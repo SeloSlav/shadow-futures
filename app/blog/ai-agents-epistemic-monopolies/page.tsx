@@ -62,6 +62,11 @@ const references = {
     entry: <>Salganik, M. J., Dodds, P. S., &amp; Watts, D. J. (2006). Experimental study of inequality and unpredictability in an artificial cultural market. <i>Science, 311</i>(5762), 854–856.</>,
     url: "https://doi.org/10.1126/science.1121066",
   },
+  sansbury: {
+    cite: "Sansbury, 2024",
+    entry: <>Sansbury, J. (2024, November 17). <i>How we build 2.0.</i></>,
+    url: "https://www.workbyjacob.com/thoughts/how-we-build-2-0",
+  },
   strauss: {
     cite: "Strauss et al., 2026",
     entry: <>Strauss, I., Yang, J., &amp; Mazzucato, M. (2026). “Rich-get-richer”? Platform attention and earnings inequality using Patreon earnings data. <i>Industrial and Corporate Change.</i> Advance online publication.</>,
@@ -81,6 +86,11 @@ const references = {
     cite: "U.S. Department of the Treasury, 1945",
     entry: <>U.S. Department of the Treasury. (1945). <i>Annual report of the Secretary of the Treasury on the state of the finances for the fiscal year ended June 30, 1944.</i> U.S. Government Printing Office.</>,
     url: "https://fraser.stlouisfed.org/title/194/item/5590",
+  },
+  yang: {
+    cite: "Yang, 2026",
+    entry: <>Yang, P. (2026, December 6). <i>How I built the most AI-pilled company in the world | Jacob Sansbury</i> [Video]. YouTube.</>,
+    url: "https://www.youtube.com/watch?v=LD0UjRTQSEk&t=1138s",
   },
 };
 
@@ -130,6 +140,10 @@ export default function EpistemicMonopoliesPage() {
           <p>In the more ambitious post-ASI scenario, a firm could multiply its output a thousandfold without posting a thousand vacancies. That is a thought experiment about the link between growth and employment. What happens to wages depends in part on how quickly the capital needed to automate tasks can be built, a variable that changes the outcome even within formal models of the transition <Cite source="korinek" />.</p>
           <p>Picture two firms that supply software to dental practices. Each has agents good enough to build an insurance-claims tool overnight. One firm’s software is already open on ten thousand reception desks. It can turn on a trial before the other founder has arranged a meeting with a dentist. Give that founder another hundred agents. Which one can get the receptionist to pick up the phone?</p>
           <p>Scale buys real improvements. The first firm can learn from billing mistakes at thousands of practices. It can also use the sales proceeds to secure another distribution agreement. Increasing returns let an early lead change the terms on which customers make later choices <Cite source="arthur" />. Several big suppliers might be fighting furiously over the same desks while an independent developer’s window to enter shrinks from months to a weekend. An opportunity can close before the person best placed to use it learns it was there.</p>
+
+          <h2 id="spawn">How long could we tell whether Spawn had the best engine?</h2>
+          <p>If I wanted to make a multiplayer game in a browser today, I’d pick Spawn over almost any other engine. Watch its founder, Jacob Sansbury, ask Savi, the agent inside the game, for mountains and a lake. The mountains rise around his character while he’s still standing there. Ten people run the company that built this. In his December interview with Peter Yang, Sansbury said he thought a company could go public with fewer than twenty people and that he expected to keep Spawn’s own team at ten or fifteen <Cite source="yang" locator="18:58–21:13" />.</p>
+          <p>Sansbury offers a good reason to care about the engines that might come after his. In an early design note for Spawn, he imagined giving someone four versions of the app they’d asked for. The interesting moment comes when they spot something in one version they’d never have thought to request <Cite source="sansbury" />. I’d like the same chance to be surprised by someone else’s game engine. Suppose Spawn goes public with fifteen employees. Suppose, too, that by then so many creators and players have gathered there that a rival builds a clever prototype and can’t find a group willing to spend Friday night trying it. I can tell you why I’d choose Spawn today. Five years after that IPO, how would I know whether I’d still choose it if the other team had got a few Fridays with the same players?</p>
 
           <h2>What a creator market can tell us about merit</h2>
           <p>There is an experiment close to the MrBeast thought experiment that we actually can run. In MusicLab, 14,341 people could listen to unfamiliar songs and download the ones they liked. Some saw what earlier listeners had chosen. For those listeners the researchers ran separate worlds, each with its own download history. Stronger social influence made success more unequal within worlds and less predictable across them. The best songs rarely did badly. Quite a few of the others could end up almost anywhere <Cite source="salganik" />.</p>
