@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 
 import { BOOK } from "@/lib/book";
+import { BLOG, BLOG_POSTS } from "@/lib/blog";
 import { SITE_ORIGIN } from "@/lib/site";
 import { ACQUISITION_PAPER, COMPANION_PAPERS, RESEARCH_PUBLISHED_DATE, RESEARCH_UPDATED_DATE } from "@/lib/papers";
 import { PAPER } from "@/lib/paper/citation";
@@ -17,6 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: SITE_ORIGIN, lastModified: catalogueModified > siteCopyModified ? catalogueModified : siteCopyModified },
     { url: `${SITE_ORIGIN}/book`, lastModified: discoveryModified },
+    { url: `${SITE_ORIGIN}${BLOG.path}`, lastModified: new Date(Math.max(...BLOG_POSTS.map((post) => Date.parse(post.published)))) },
+    ...BLOG_POSTS.map((post) => ({ url: `${SITE_ORIGIN}${post.path}`, lastModified: new Date(post.published) })),
     { url: `${SITE_ORIGIN}/paper`, lastModified: paperModified },
     { url: `${SITE_ORIGIN}/papers`, lastModified: catalogueModified },
     { url: `${SITE_ORIGIN}${ACQUISITION_PAPER.evidencePath}`, lastModified: new Date(ACQUISITION_PAPER.publishedDate) },

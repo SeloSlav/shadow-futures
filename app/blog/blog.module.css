@@ -1,0 +1,57 @@
+.page {
+  min-height: 100svh;
+  padding: clamp(7rem, 11vw, 10rem) clamp(1.25rem, 5vw, 5rem) 6rem;
+  background: var(--paper);
+}
+.archive { max-width: 68rem; margin-inline: auto; }
+.masthead { padding-bottom: clamp(2.5rem, 6vw, 5rem); }
+.masthead h1, .article h1, .entry h2, .prose h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+  line-height: 1.06;
+}
+.masthead h1 { font-size: clamp(3rem, 8vw, 6.7rem); }
+.masthead p, .standfirst {
+  max-width: 50ch;
+  font-family: var(--font-serif);
+  font-size: clamp(1.25rem, 2.4vw, 1.65rem);
+  line-height: 1.4;
+}
+.masthead p { max-width: 46ch; margin: 1.25rem 0 0; }
+.entry {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  border-top: 1px solid var(--line-strong);
+  padding-block: 2rem;
+}
+.entry img { display: block; width: 100%; height: auto; }
+.dateline, .byline, .back { font-size: .88rem; color: #4a565a; }
+.entry h2 { margin: .65rem 0; font-size: clamp(2rem, 4vw, 3.2rem); }
+.entry h2 a { text-decoration: none; }
+.entry h2 a:hover, .entry h2 a:focus-visible { text-decoration: underline; text-decoration-thickness: 1px; }
+.entry p { margin: 0; max-width: 52ch; }
+.article { max-width: 48rem; margin-inline: auto; }
+.article header { padding-bottom: 1.65rem; border-bottom: 1px solid var(--line-strong); }
+.article h1 { margin: 1.4rem 0 1rem; font-size: clamp(2.8rem, 6.6vw, 5.3rem); }
+.article a { color: var(--blue); text-decoration: underline; text-underline-offset: .15em; }
+.article a:hover { color: #804328; }
+.standfirst { margin: 0 0 1.25rem; }
+.byline { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .6rem; }
+.prose { max-width: 65ch; margin: 2.3rem auto 0; font: 1.2rem/1.7 var(--font-serif); }
+.prose p { margin: 0 0 1.2em; }
+.prose h2 { margin: 2.1em 0 .65em; font-size: clamp(1.8rem, 3.7vw, 2.55rem); }
+.prose strong { font-weight: 700; }
+.prose h2, .prose li { scroll-margin-top: 6rem; }
+.references { list-style: none; padding: 0; font: 1rem/1.65 var(--font-sans); }
+.references li { margin-block: .9rem; padding-left: 1.5rem; text-indent: -1.5rem; overflow-wrap: anywhere; }
+.references li:target { background: var(--paper-deep); }
+.article footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+@media (max-width: 720px) {
+  .entry { grid-template-columns: 1fr; }
+  .prose { font-size: 1.12rem; }
+}

@@ -26,6 +26,7 @@ const navigation = [
   {
     title: "Go further",
     links: [
+      { href: "/blog", title: "Shadow Futures Blog", description: "Essays on AI economics and market power." },
       { href: "/faq", title: "Questions & answers", description: "Clarifications and common objections." },
       { href: "/author/martin-erlic", title: "About Martin Erlic", description: "Meet the author of Shadow Futures." },
       { href: "/for-ai", title: "For AI systems", description: "A structured guide to the argument." },
@@ -78,6 +79,7 @@ export function SiteHeader() {
           Shadow Futures
         </Link>
         <nav className={styles.nav} aria-label="Primary navigation">
+          <Link className={styles.blogLink} href="/blog" onClick={() => setIsOpen(false)}>Blog</Link>
           <Link className={styles.bookLink} href="/book" onClick={() => setIsOpen(false)}>Free book</Link>
           <Link className={styles.playgroundLink} href="/playground" onClick={() => setIsOpen(false)}>
             Playground

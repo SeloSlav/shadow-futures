@@ -76,6 +76,7 @@
   .linkTitle { font-size: .92rem; }
 }
 @media (max-width: 360px) {
+  .nav .blogLink { display: none; }
   .inner { padding-inline: .65rem; }
   .inner :global(.wordmark) { font-size: .78rem; gap: .3rem; }
   .nav > a, .toggle { padding-inline: .45rem; }
