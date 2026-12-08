@@ -14,11 +14,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const catalogueModified = new Date(`${RESEARCH_UPDATED_DATE}T00:00:00.000Z`);
   const siteCopyModified = new Date("2026-11-24T00:00:00.000Z");
   const bookPdfModified = new Date(`${BOOK.date}T00:00:00.000Z`);
+  const blogModified = BLOG_POSTS.length ? new Date(BLOG_POSTS[0].published) : undefined;
 
   return [
-    { url: SITE_ORIGIN, lastModified: catalogueModified > siteCopyModified ? catalogueModified : siteCopyModified },
+    { url: SITE_ORIGIN, lastModified: new Date(Math.max(catalogueModified.getTime(), siteCopyModified.getTime(), blogModified?.getTime() ?? 0)) },
     { url: `${SITE_ORIGIN}/book`, lastModified: discoveryModified },
-    { url: `${SITE_ORIGIN}${BLOG.path}`, lastModified: new Date(Math.max(...BLOG_POSTS.map((post) => Date.parse(post.published)))) },
+    { url: `${SITE_ORIGIN}${BLOG.path}`, lastModified: blogModified },
     ...BLOG_POSTS.map((post) => ({ url: `${SITE_ORIGIN}${post.path}`, lastModified: new Date(post.published) })),
     { url: `${SITE_ORIGIN}/paper`, lastModified: paperModified },
     { url: `${SITE_ORIGIN}/papers`, lastModified: catalogueModified },

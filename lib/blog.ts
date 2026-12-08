@@ -29,7 +29,10 @@ export const LOTTERY_ECONOMY = {
   imageAlt: "Lockdown by 52metro ranked 26th without popularity cues, first in one MusicLab world and 40th in another, out of 48 songs.",
 };
 
-export const BLOG_POSTS = [LOTTERY_ECONOMY, EPISTEMIC_MONOPOLIES];
+// For posts published on the same day, keep the newer release first here.
+export const BLOG_POSTS = [LOTTERY_ECONOMY, EPISTEMIC_MONOPOLIES].sort(
+  (a, b) => b.published.localeCompare(a.published),
+);
 export type BlogPost = (typeof BLOG_POSTS)[number];
 
 export const BLOG_AUTHOR = {

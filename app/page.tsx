@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { LatestPosts } from "@/components/latest-posts";
 import { CreatorStoryPage } from "@/components/story/creator-story-page";
 import { BOOK, BOOK_DESCRIPTION, BOOK_FULL_TITLE } from "@/lib/book";
 import { BOOK_SCHEMA } from "@/lib/book-schema";
@@ -71,7 +72,7 @@ export default function HomePage() {
           __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
         }}
       />
-      <CreatorStoryPage />
+      <CreatorStoryPage latestPosts={<LatestPosts />} />
     </>
   );
 }

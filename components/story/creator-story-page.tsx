@@ -213,13 +213,14 @@ function NoveltyBridge() {
   );
 }
 
-export function CreatorStoryPage() {
+export function CreatorStoryPage({ latestPosts }: { latestPosts: React.ReactNode }) {
   const [citationCopied, setCitationCopied] = useState(false);
 
   return (
     <>
       <BookHero />
       <main id="main-content" className="landing-story">
+        {latestPosts}
         <NoveltyBridge />
         <StorySection
           id="breakout"
