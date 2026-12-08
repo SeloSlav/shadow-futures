@@ -55,6 +55,13 @@ export default function BlogPage() {
             <Image src={post.image} alt={post.imageAlt} width={1400} height={684} sizes="(max-width: 720px) 90vw, 40vw" />
           </article>
         ))}
+        <nav className={`${styles.archiveFooter} ${styles.moreLinks}`} aria-labelledby="blog-research">
+          <h2 id="blog-research">Explore the research</h2>
+          <ul>
+            <li><Link href="/book">Read the free Shadow Futures book</Link></li>
+            <li><Link href="/playground">Try the comparison-budget simulator</Link></li>
+          </ul>
+        </nav>
       </div>
     </main>
   );

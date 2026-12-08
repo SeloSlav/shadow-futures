@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
-import { BLOG, BLOG_AUTHOR, formatBlogDate, type BlogPost } from "@/lib/blog";
+import { BLOG, BLOG_AUTHOR, BLOG_POSTS, formatBlogDate, type BlogPost } from "@/lib/blog";
 import { AUTHOR } from "@/lib/paper/citation";
 import { SITE_ORIGIN } from "@/lib/site";
 import styles from "./blog.module.css";
@@ -27,6 +27,7 @@ export function articleMetadata(post: BlogPost): Metadata {
 
 export function BlogArticle({ post, references, children }: { post: BlogPost; references: References; children: ReactNode }) {
   const url = `${SITE_ORIGIN}${post.path}`;
+  const morePosts = BLOG_POSTS.filter((other) => other.path !== post.path).slice(0, 3);
   const article = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -67,7 +68,19 @@ export function BlogArticle({ post, references, children }: { post: BlogPost; re
             ))}
           </ul>
         </div>
-        <footer><Link href={BLOG.path}>← All blog posts</Link></footer>
+        <footer>
+          {morePosts.length > 0 && (
+            <nav className={styles.moreLinks} aria-labelledby="more-posts">
+              <h2 id="more-posts">More posts</h2>
+              <ul>
+                {morePosts.map((other) => (
+                  <li key={other.path}><Link href={other.path}>{other.title}</Link></li>
+                ))}
+              </ul>
+            </nav>
+          )}
+          <Link href={BLOG.path}>← All blog posts</Link>
+        </footer>
       </article>
     </main>
   );

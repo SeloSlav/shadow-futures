@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { EPISTEMIC_MONOPOLIES as post } from "@/lib/blog";
+import { EPISTEMIC_MONOPOLIES as post, LOTTERY_ECONOMY } from "@/lib/blog";
 import { PAPER } from "@/lib/paper/citation";
 import { SITE_ORIGIN } from "@/lib/site";
 import { articleMetadata, BlogArticle } from "../blog-article";
@@ -100,9 +100,10 @@ export default function EpistemicMonopoliesPage() {
       <p>If I wanted to make a multiplayer game in a browser today, I’d pick Spawn over almost any other engine. Watch its founder, Jacob Sansbury, ask Savi, the agent inside the game, for mountains and a lake. The mountains rise around his character while he’s still standing there. Ten people run the company that built this. In his December interview with Peter Yang, Sansbury said he thought a company could go public with fewer than twenty people and that he expected to keep Spawn’s own team at ten or fifteen <Cite source="yang" locator="18:58–21:13" />.</p>
       <p>Sansbury offers a good reason to care about the engines that might come after his. In an early design note for Spawn, he imagined giving someone four versions of the app they’d asked for. The interesting moment comes when they spot something in one version they’d never have thought to request <Cite source="sansbury" />. I’d like the same chance to be surprised by someone else’s game engine. Suppose Spawn goes public with fifteen employees. Suppose, too, that by then so many creators and players have gathered there that a rival builds a clever prototype and can’t find a group willing to spend Friday night trying it. I can tell you why I’d choose Spawn today. Five years after that IPO, how would I know whether I’d still choose it if the other team had got a few Fridays with the same players?</p>
 
-      <h2>What a creator market can tell us about merit</h2>
+      <h2 id="musiclab">What a creator market can tell us about merit</h2>
       <p>There is an experiment close to the MrBeast thought experiment that we actually can run. In MusicLab, 14,341 people could listen to unfamiliar songs and download the ones they liked. Some saw what earlier listeners had chosen. For those listeners the researchers ran separate worlds, each with its own download history. Stronger social influence made success more unequal within worlds and less predictable across them. The best songs rarely did badly. Quite a few of the others could end up almost anywhere <Cite source="salganik" />.</p>
       <p>Real creators have rent to pay between uploads. In Patreon earnings data from 2018, 2021 and 2024, researchers found distributions resembling a power law, with a small group collecting a large share. The sample captures what people earned through Patreon. It gives us a window into the odds of earning a living from an audience, while sponsorships and other income remain outside its scope <Cite source="strauss" />. We’ve always had room for a handful of rock stars. I’d be reluctant to tell a dental receptionist that her family’s grocery budget now depends on her becoming one.</p>
+      <p>In <Link href={LOTTERY_ECONOMY.path}>{LOTTERY_ECONOMY.title}</Link>, I follow one song that finished first in one MusicLab world and 40th in another. Which chart would we trust to set the band’s pay?</p>
       <p>The disturbing feature of the music experiment is also its great luxury. Somebody recorded all the songs before the contest began. In an economy, the first round decides who can pay for studio time. The better a network gets at rewarding an apparent winner, the fewer occasions it may leave for anybody to establish how good that winner really is. That is the paradox of meritocracy I have in mind. Admiration for the achievement is quite compatible with uncertainty about what the same audience might have admired.</p>
 
       <h2>The comparison budget and shadow deadweight loss</h2>

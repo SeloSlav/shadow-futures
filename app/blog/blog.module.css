@@ -54,6 +54,11 @@
 .references li { margin-block: .9rem; padding-left: 1.5rem; text-indent: -1.5rem; overflow-wrap: anywhere; }
 .references li:target { background: var(--paper-deep); }
 .article footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.archiveFooter { border-top: 1px solid var(--line); padding-top: 1rem; }
+.moreLinks h2 { margin: 0; font: 500 1.65rem/1.2 var(--font-serif); }
+.moreLinks ul { list-style: none; padding: 0; margin: .65rem 0 1.2rem; }
+.moreLinks li + li { margin-top: .45rem; }
+.moreLinks a { color: var(--blue); text-decoration: underline; text-underline-offset: .15em; }
 @media (max-width: 720px) {
   .entry { grid-template-columns: 1fr; }
   .prose { font-size: 1.12rem; }
